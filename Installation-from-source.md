@@ -5,4 +5,6 @@
 `
 sudo apt-get install libgtk2.0-dev csh
 `
-3. Use the [configure.sh](https://gist.githubusercontent.com/kazeevn/2ba53b41dc2bc0f859bd68e1f836be25/raw/9f98f077c2530f039e9ef331c5c5d2dc44d6d0ca/configure.sh) with the fixed cspice download
+3. `cd GMAT-R2016a/depends`
+4. Get the [configure.sh](https://gist.githubusercontent.com/kazeevn/2ba53b41dc2bc0f859bd68e1f836be25/raw/9f98f077c2530f039e9ef331c5c5d2dc44d6d0ca/configure.sh) with the fixed cspice download
+5. Build dependencies via `./configure.sh`
